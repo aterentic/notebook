@@ -1,3 +1,7 @@
+## 2026-12-26
+
+[Internet Friends](https://xkcd.com/3338/)
+
 ## 2026-09-25
 
 [The Face of a Revolution](https://www.imdb.com/title/tt2223372/)
